@@ -1,0 +1,36 @@
+{
+  "name": "roblox-opencloud-mcp",
+  "version": "1.0.0",
+  "description": "Model Context Protocol (MCP) server for Roblox Open Cloud API (DataStores, MessagingService, UserRestrictions, Group Roles).",
+  "type": "module",
+  "main": "./src/index.js",
+  "bin": {
+    "roblox-opencloud-mcp": "bin/cli.js"
+  },
+  "scripts": {
+    "start": "node ./bin/cli.js",
+    "test": "node --test ./test/*.test.js"
+  },
+  "keywords": [
+    "roblox",
+    "open-cloud",
+    "mcp",
+    "model-context-protocol",
+    "codex",
+    "claude-code",
+    "ai-tools"
+  ],
+  "author": "Kaan Yılmaz <https://github.com/KQQN0>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KQQN0/roblox-opencloud-mcp.git"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "zod": "^3.23.8"
+  }
+}
